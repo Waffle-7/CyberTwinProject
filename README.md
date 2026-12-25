@@ -2,7 +2,7 @@
 
 **CyberTwin** is a security-focused Digital Twin platform for smart-home IoT environments. It combines real-time 3D visualization, MQTT-based telemetry ingestion, two-layer machine learning anomaly detection, tamper-evident SHA-256 hash-chained forensic logging, and Saudi PDPL consent controls.
 
-> **Publication:** Accepted for oral presentation at **CCTS 2026** and publication in Springer's *Proceedings in Technology Transfer* book series.
+> **Publication:** *"CyberTwin: A Security-Centric Digital Twin for Smart Homes"* — Accepted for oral presentation at **CCTS 2026** and publication in Springer's *Proceedings in Technology Transfer* book series. *(Official link/DOI will be added upon publication.)*
 
 ---
 
@@ -13,7 +13,7 @@
 - **Two-Layer ML Anomaly Detection:** Combines **Isolation Forest** and **Random Forest** (trained with SMOTE oversampling for rare attack classes).
 - **Tamper-Evident Forensic Logging:** SHA-256 hash-chained event logs for integrity verification.
 - **Privacy & Compliance:** Built-in consent controls aligned with the **Saudi PDPL**.
-- **Full Containerized Stack:** One-command deployment with Docker Compose (MQTT broker, backend, ingestion bridge, database, C2/ML engine, and Home Assistant).
+- **Full Containerized Stack:** Containerized architecture with Docker Compose (MQTT broker, backend, ingestion bridge, database, C2/ML engine, and Home Assistant).
 
 ---
 
@@ -39,12 +39,14 @@
 
 ---
 
-## Quick Start (Docker — Recommended)
+## Architecture & Deployment Overview (Docker)
 
-Using **Docker** ensures the same Python (**3.12**) environment, database volume, MQTT broker, and ingestion bridge. Avoid Python 3.13+ for local `uvicorn` due to `passlib` / `bcrypt` compatibility.
+> **Note:** This public repository serves as a code and architecture showcase. Pre-trained ML models (`.joblib`), raw datasets (`.csv`), and the 3D house asset (`house.obj`) are excluded for repository size and academic purposes.
+
+The full system runs via **Docker** to ensure a consistent Python (**3.12**) environment, database volume, MQTT broker, and ingestion bridge.
 
 1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) (or Docker Engine + Compose v2).
-2. Run the stack from `infra/`:
+2. Run the desired profile from `infra/`:
 
    **Light stack (dashboard development — no IoT publishers):**
    ```bash
@@ -72,12 +74,6 @@ Using **Docker** ensures the same Python (**3.12**) environment, database volume
    npm install
    npm run dev
    ```
-
-> **Note:** Do not run host `uvicorn` against a different `cybertwin.db` than the Docker volume if you expect MQTT simulators and the bridge data to appear in the dashboard.
-
-### Optional: Running Backend on Host
-
-Use **Python 3.12** (see `.python-version`), create a virtual environment, install `infra/services/backend/requirements.txt`, and run from `infra/services/backend` with `DATABASE_URL` pointing to the shared DB.
 
 ---
 
