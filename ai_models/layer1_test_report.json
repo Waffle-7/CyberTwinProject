@@ -1,0 +1,3699 @@
+{
+    "test_summary": {
+        "total_samples": 615,
+        "anomalies_detected_and_sent_to_layer2": 384,
+        "false_alarms": 13
+    },
+    "detailed_results": [
+        {
+            "sample_id": 1,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 2,
+            "label": "BENIGN",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 3,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 4,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 5,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 6,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 7,
+            "label": "BENIGN",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 8,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 9,
+            "label": "BENIGN",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 10,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 11,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 12,
+            "label": "BENIGN",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 13,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 14,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 15,
+            "label": "BENIGN",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 16,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 17,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 18,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 19,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 20,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 21,
+            "label": "BENIGN",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 22,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 23,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 24,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 25,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 26,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 27,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 28,
+            "label": "BENIGN",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 29,
+            "label": "BENIGN",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 30,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 31,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 32,
+            "label": "BENIGN",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 33,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 34,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 35,
+            "label": "BENIGN",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 36,
+            "label": "BENIGN",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 37,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 38,
+            "label": "BENIGN",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 39,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 40,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 41,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 42,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 43,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 44,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 45,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 46,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 47,
+            "label": "BENIGN",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 48,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 49,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 50,
+            "label": "BENIGN",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 1,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 2,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 3,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 4,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 5,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 6,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 7,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 8,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 9,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 10,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 11,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 12,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 13,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 14,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 15,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 16,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 17,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 18,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 19,
+            "label": "DoS GoldenEye",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 20,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 21,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 22,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 23,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 24,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 25,
+            "label": "DoS GoldenEye",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 26,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 27,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 28,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 29,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 30,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 31,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 32,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 33,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 34,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 35,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 36,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 37,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 38,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 39,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 40,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 41,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 42,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 43,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 44,
+            "label": "DoS GoldenEye",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 45,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 46,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 47,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 48,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 49,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 50,
+            "label": "DoS GoldenEye",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 1,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 2,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 3,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 4,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 5,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 6,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 7,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 8,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 9,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 10,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 11,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 12,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 13,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 14,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 15,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 16,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 17,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 18,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 19,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 20,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 21,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 22,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 23,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 24,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 25,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 26,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 27,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 28,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 29,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 30,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 31,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 32,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 33,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 34,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 35,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 36,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 37,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 38,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 39,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 40,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 41,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 42,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 43,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 44,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 45,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 46,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 47,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 48,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 49,
+            "label": "Bot",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 50,
+            "label": "Bot",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 1,
+            "label": "DoS Hulk",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 2,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 3,
+            "label": "DoS Hulk",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 4,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 5,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 6,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 7,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 8,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 9,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 10,
+            "label": "DoS Hulk",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 11,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 12,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 13,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 14,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 15,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 16,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 17,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 18,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 19,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 20,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 21,
+            "label": "DoS Hulk",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 22,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 23,
+            "label": "DoS Hulk",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 24,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 25,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 26,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 27,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 28,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 29,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 30,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 31,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 32,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 33,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 34,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 35,
+            "label": "DoS Hulk",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 36,
+            "label": "DoS Hulk",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 37,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 38,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 39,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 40,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 41,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 42,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 43,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 44,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 45,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 46,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 47,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 48,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 49,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 50,
+            "label": "DoS Hulk",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 1,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 2,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 3,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 4,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 5,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 6,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 7,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 8,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 9,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 10,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 11,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 12,
+            "label": "DoS slowloris",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 13,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 14,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 15,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 16,
+            "label": "DoS slowloris",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 17,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 18,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 19,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 20,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 21,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 22,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 23,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 24,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 25,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 26,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 27,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 28,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 29,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 30,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 31,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 32,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 33,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 34,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 35,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 36,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 37,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 38,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 39,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 40,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 41,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 42,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 43,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 44,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 45,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 46,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 47,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 48,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 49,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 50,
+            "label": "DoS slowloris",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 1,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 2,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 3,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 4,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 5,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 6,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 7,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 8,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 9,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 10,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 11,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 12,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 13,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 14,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 15,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 16,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 17,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 18,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 19,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 20,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 21,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 22,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 23,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 24,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 25,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 26,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 27,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 28,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 29,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 30,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 31,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 32,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 33,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 34,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 35,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 36,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 37,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 38,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 39,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 40,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 41,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 42,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 43,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 44,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 45,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 46,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 47,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 48,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 49,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 50,
+            "label": "Web Attack \ufffd Brute Force",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 1,
+            "label": "Web Attack \ufffd Sql Injection",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 2,
+            "label": "Web Attack \ufffd Sql Injection",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 3,
+            "label": "Web Attack \ufffd Sql Injection",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 4,
+            "label": "Web Attack \ufffd Sql Injection",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 5,
+            "label": "Web Attack \ufffd Sql Injection",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 6,
+            "label": "Web Attack \ufffd Sql Injection",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 7,
+            "label": "Web Attack \ufffd Sql Injection",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 8,
+            "label": "Web Attack \ufffd Sql Injection",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 9,
+            "label": "Web Attack \ufffd Sql Injection",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 1,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 2,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 3,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 4,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 5,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 6,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 7,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 8,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 9,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 10,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 11,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 12,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 13,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 14,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 15,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 16,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 17,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 18,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 19,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 20,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 21,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 22,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 23,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 24,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 25,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 26,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 27,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 28,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 29,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 30,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 31,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 32,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 33,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 34,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 35,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 36,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 37,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 38,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 39,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 40,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 41,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 42,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 43,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 44,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 45,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 46,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 47,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 48,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 49,
+            "label": "SSH-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 50,
+            "label": "SSH-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 1,
+            "label": "DDoS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 2,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 3,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 4,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 5,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 6,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 7,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 8,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 9,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 10,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 11,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 12,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 13,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 14,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 15,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 16,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 17,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 18,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 19,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 20,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 21,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 22,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 23,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 24,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 25,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 26,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 27,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 28,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 29,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 30,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 31,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 32,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 33,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 34,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 35,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 36,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 37,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 38,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 39,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 40,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 41,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 42,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 43,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 44,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 45,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 46,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 47,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 48,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 49,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 50,
+            "label": "DDoS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 1,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 2,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 3,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 4,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 5,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 6,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 7,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 8,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 9,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 10,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 11,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 12,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 13,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 14,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 15,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 16,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 17,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 18,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 19,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 20,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 21,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 22,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 23,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 24,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 25,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 26,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 27,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 28,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 29,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 30,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 31,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 32,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 33,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 34,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 35,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 36,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 37,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 38,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 39,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 40,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 41,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 42,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 43,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 44,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 45,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 46,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 47,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 48,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 49,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 50,
+            "label": "DoS Slowhttptest",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 1,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 2,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 3,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 4,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 5,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 6,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 7,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 8,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 9,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 10,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 11,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 12,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 13,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 14,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 15,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 16,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 17,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 18,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 19,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 20,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 21,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 22,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 23,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 24,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 25,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 26,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 27,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 28,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 29,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 30,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 31,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 32,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 33,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 34,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 35,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 36,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 37,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 38,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 39,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 40,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 41,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 42,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 43,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 44,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 45,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 46,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 47,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 48,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 49,
+            "label": "FTP-Patator",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 50,
+            "label": "FTP-Patator",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 1,
+            "label": "PortScan",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 2,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 3,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 4,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 5,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 6,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 7,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 8,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 9,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 10,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 11,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 12,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 13,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 14,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 15,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 16,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 17,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 18,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 19,
+            "label": "PortScan",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 20,
+            "label": "PortScan",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 21,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 22,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 23,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 24,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 25,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 26,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 27,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 28,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 29,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 30,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 31,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 32,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 33,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 34,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 35,
+            "label": "PortScan",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 36,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 37,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 38,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 39,
+            "label": "PortScan",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 40,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 41,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 42,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 43,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 44,
+            "label": "PortScan",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 45,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 46,
+            "label": "PortScan",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 47,
+            "label": "PortScan",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 48,
+            "label": "PortScan",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 49,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 50,
+            "label": "PortScan",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 1,
+            "label": "Infiltration",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 2,
+            "label": "Infiltration",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 3,
+            "label": "Infiltration",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 4,
+            "label": "Infiltration",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 5,
+            "label": "Infiltration",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 6,
+            "label": "Infiltration",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 1,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 2,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 3,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 4,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 5,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 6,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 7,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 8,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 9,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 10,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 11,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 12,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 13,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 14,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 15,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 16,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 17,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 18,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 19,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 20,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 21,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 22,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 23,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 24,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 25,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 26,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 27,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 28,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 29,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 30,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 31,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 32,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 33,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 34,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 35,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 36,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 37,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 38,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 39,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 40,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 41,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Anomaly",
+            "send_to_layer2": true
+        },
+        {
+            "sample_id": 42,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 43,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 44,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 45,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 46,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 47,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 48,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 49,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        },
+        {
+            "sample_id": 50,
+            "label": "Web Attack \ufffd XSS",
+            "prediction": "Normal",
+            "send_to_layer2": false
+        }
+    ]
+}

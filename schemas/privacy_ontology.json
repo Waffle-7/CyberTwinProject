@@ -1,0 +1,344 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://cybertwin.uqu/schemas/privacy_ontology.json",
+  "title": "CyberTwin Privacy Ontology",
+  "description": "Machine-readable vocabulary backing docs/privacy/ontology.md. Consumed by the consent UI, the require_consent() backend dependency, and the ROPA generator. Aligned with W3C DPV v2.0 and Saudi PDPL.",
+  "version": "1.0.0",
+  "type": "object",
+  "required": [
+    "data_subjects",
+    "data_categories",
+    "purposes",
+    "legal_bases",
+    "consent_tiers",
+    "retention_defaults",
+    "datastores"
+  ],
+  "properties": {
+    "data_subjects": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/definitions/data_subject" }
+    },
+    "data_categories": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/definitions/data_category" }
+    },
+    "purposes": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/definitions/purpose" }
+    },
+    "legal_bases": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/definitions/legal_basis" }
+    },
+    "consent_tiers": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/definitions/consent_tier" }
+    },
+    "retention_defaults": {
+      "type": "object",
+      "additionalProperties": { "type": "integer", "minimum": 0 },
+      "description": "Default retention in days, keyed by data_category id"
+    },
+    "datastores": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/definitions/datastore" }
+    }
+  },
+  "definitions": {
+    "data_subject": {
+      "type": "object",
+      "required": ["label"],
+      "properties": {
+        "label": { "type": "string" },
+        "notes": { "type": "string" }
+      }
+    },
+    "data_category": {
+      "type": "object",
+      "required": ["label", "default_tier", "examples"],
+      "properties": {
+        "label": { "type": "string" },
+        "default_tier": { "type": "string" },
+        "examples": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "purpose": {
+      "type": "object",
+      "required": [
+        "label",
+        "description",
+        "data_categories",
+        "default_tier",
+        "default_legal_basis",
+        "default_state",
+        "datastore"
+      ],
+      "properties": {
+        "label": { "type": "string" },
+        "description": { "type": "string" },
+        "data_categories": { "type": "array", "items": { "type": "string" } },
+        "default_tier": { "type": "string" },
+        "default_legal_basis": { "type": "string" },
+        "default_state": { "enum": ["on", "off", "required"] },
+        "datastore": { "type": "string" },
+        "retention_override_days": { "type": "integer" },
+        "ui_visible": { "type": "boolean", "default": true }
+      }
+    },
+    "legal_basis": {
+      "type": "object",
+      "required": ["label", "pdpl_article"],
+      "properties": {
+        "label": { "type": "string" },
+        "pdpl_article": { "type": "string" },
+        "notes": { "type": "string" }
+      }
+    },
+    "consent_tier": {
+      "type": "object",
+      "required": ["label", "friction", "default_state"],
+      "properties": {
+        "label": { "type": "string" },
+        "friction": { "enum": ["none", "password", "password_plus_disclosure", "explicit_optin"] },
+        "default_state": { "enum": ["on", "off", "required"] }
+      }
+    },
+    "datastore": {
+      "type": "object",
+      "required": ["label", "encryption"],
+      "properties": {
+        "label": { "type": "string" },
+        "encryption": { "type": "string" },
+        "notes": { "type": "string" }
+      }
+    }
+  },
+  "data_subjects": {
+    "home_owner": {
+      "label": "Home Owner",
+      "notes": "Account holder; can grant/revoke any non-essential consent."
+    },
+    "resident": {
+      "label": "Resident",
+      "notes": "Cohabitant under owner consent + household-notice obligation."
+    },
+    "visitor": {
+      "label": "Visitor",
+      "notes": "Transient; processed under legitimate interest with 24h media retention."
+    },
+    "analyst": {
+      "label": "Security Analyst",
+      "notes": "Internal user investigating incidents; access is audited."
+    }
+  },
+  "data_categories": {
+    "identifiers": {
+      "label": "Identifiers",
+      "default_tier": "tier0_essential",
+      "examples": ["username", "email", "account_id"]
+    },
+    "device_telemetry": {
+      "label": "Device Telemetry",
+      "default_tier": "tier1_functional",
+      "examples": ["sensor readings", "device status", "RSSI"]
+    },
+    "behavioral": {
+      "label": "Behavioral Patterns",
+      "default_tier": "tier2_sensitive",
+      "examples": ["room occupancy timing", "routine fingerprints"]
+    },
+    "media": {
+      "label": "Media",
+      "default_tier": "tier2_sensitive",
+      "examples": ["camera frames", "audio clips"]
+    },
+    "biometric_adjacent": {
+      "label": "Biometric-Adjacent",
+      "default_tier": "tier2_sensitive",
+      "examples": ["gait", "voice timbre", "body-pose"]
+    },
+    "forensic_evidence": {
+      "label": "Forensic Evidence",
+      "default_tier": "tier0_essential",
+      "examples": ["signed event chains", "incident snapshots"]
+    },
+    "audit_metadata": {
+      "label": "Audit Metadata",
+      "default_tier": "tier0_essential",
+      "examples": ["who accessed what", "consent change log"]
+    }
+  },
+  "purposes": {
+    "essential_services": {
+      "label": "Essential Services",
+      "description": "Core auth, device control, and emergency response.",
+      "data_categories": ["identifiers"],
+      "default_tier": "tier0_essential",
+      "default_legal_basis": "contract",
+      "default_state": "required",
+      "datastore": "app_db"
+    },
+    "analytics": {
+      "label": "Data Collection & Analytics",
+      "description": "Improve security and personalize recommendations.",
+      "data_categories": ["device_telemetry", "behavioral"],
+      "default_tier": "tier1_functional",
+      "default_legal_basis": "consent",
+      "default_state": "on",
+      "datastore": "D2"
+    },
+    "security_notifications": {
+      "label": "Security Notifications",
+      "description": "Email and push notifications for alerts and account activity.",
+      "data_categories": ["identifiers", "device_telemetry"],
+      "default_tier": "tier1_functional",
+      "default_legal_basis": "consent",
+      "default_state": "on",
+      "datastore": "app_db"
+    },
+    "camera_monitoring": {
+      "label": "Camera Recording & Monitoring",
+      "description": "Continuous recording and AI motion analysis.",
+      "data_categories": ["media", "biometric_adjacent"],
+      "default_tier": "tier2_sensitive",
+      "default_legal_basis": "consent",
+      "default_state": "on",
+      "datastore": "D5",
+      "retention_override_days": 1
+    },
+    "third_party_sharing": {
+      "label": "Third-Party Data Sharing",
+      "description": "Share anonymized security data with trusted partners.",
+      "data_categories": ["behavioral"],
+      "default_tier": "tier3_sharing",
+      "default_legal_basis": "consent",
+      "default_state": "off",
+      "datastore": "external"
+    },
+    "device_telemetry": {
+      "label": "Device Telemetry Processing",
+      "description": "Ingest and process raw telemetry from smart devices.",
+      "data_categories": ["device_telemetry"],
+      "default_tier": "tier1_functional",
+      "default_legal_basis": "consent",
+      "default_state": "on",
+      "datastore": "D2",
+      "ui_visible": false
+    },
+    "anomaly_detection": {
+      "label": "Anomaly Detection",
+      "description": "Detect deviations from learned device baselines.",
+      "data_categories": ["device_telemetry", "behavioral"],
+      "default_tier": "tier1_functional",
+      "default_legal_basis": "consent",
+      "default_state": "on",
+      "datastore": "D5",
+      "ui_visible": false
+    },
+    "forensic_replay": {
+      "label": "Forensic Replay & Investigation",
+      "description": "Replay evidence for analyst review.",
+      "data_categories": ["media", "behavioral", "forensic_evidence"],
+      "default_tier": "tier2_sensitive",
+      "default_legal_basis": "consent",
+      "default_state": "off",
+      "datastore": "D1",
+      "ui_visible": false
+    },
+    "incident_export": {
+      "label": "Incident Export to Authorities",
+      "description": "Export forensic evidence to law-enforcement under PDPL Art. 16.",
+      "data_categories": ["forensic_evidence"],
+      "default_tier": "tier0_essential",
+      "default_legal_basis": "legal_obligation",
+      "default_state": "required",
+      "datastore": "D1",
+      "ui_visible": false
+    }
+  },
+  "legal_bases": {
+    "consent": {
+      "label": "Consent",
+      "pdpl_article": "Art. 5 — explicit consent",
+      "notes": "Default for all Tier 1–3 purposes."
+    },
+    "contract": {
+      "label": "Contract",
+      "pdpl_article": "Art. 5 — contractual necessity",
+      "notes": "Account provisioning."
+    },
+    "legal_obligation": {
+      "label": "Legal Obligation",
+      "pdpl_article": "Art. 16 — security & forensics exemption",
+      "notes": "Forensic preservation and lawful disclosure."
+    },
+    "legitimate_interest": {
+      "label": "Legitimate Interest",
+      "pdpl_article": "Art. 5 — balanced legitimate interest",
+      "notes": "Visitor data captured incidentally; balanced by 24h retention."
+    }
+  },
+  "consent_tiers": {
+    "tier0_essential": {
+      "label": "Tier 0 — Essential",
+      "friction": "none",
+      "default_state": "required"
+    },
+    "tier1_functional": {
+      "label": "Tier 1 — Functional",
+      "friction": "password",
+      "default_state": "on"
+    },
+    "tier2_sensitive": {
+      "label": "Tier 2 — Sensitive",
+      "friction": "password_plus_disclosure",
+      "default_state": "on"
+    },
+    "tier3_sharing": {
+      "label": "Tier 3 — Sharing",
+      "friction": "explicit_optin",
+      "default_state": "off"
+    }
+  },
+  "retention_defaults": {
+    "identifiers": 99999,
+    "device_telemetry": 30,
+    "behavioral": 90,
+    "media": 1,
+    "biometric_adjacent": 7,
+    "forensic_evidence": 365,
+    "audit_metadata": 365
+  },
+  "datastores": {
+    "app_db": {
+      "label": "Application DB (users, alerts)",
+      "encryption": "AES-GCM at rest",
+      "notes": "Backs the FastAPI app."
+    },
+    "D1": {
+      "label": "D1 — Forensic Logs",
+      "encryption": "AES-GCM, hash-chained, append-only"
+    },
+    "D2": {
+      "label": "D2 — Baselines & History",
+      "encryption": "AES-GCM"
+    },
+    "D3": {
+      "label": "D3 — Registry / Policies / RBAC",
+      "encryption": "AES-GCM"
+    },
+    "D4": {
+      "label": "D4 — Privacy & Audit",
+      "encryption": "AES-GCM"
+    },
+    "D5": {
+      "label": "D5 — Event Cache",
+      "encryption": "AES-GCM, ephemeral"
+    },
+    "external": {
+      "label": "Outbound (no resting copy)",
+      "encryption": "TLS 1.3 in transit"
+    }
+  }
+}

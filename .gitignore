@@ -1,0 +1,43 @@
+# Node
+node_modules/
+dist/
+
+# Env (never commit secrets; teammates copy from examples)
+.env
+.env.local
+**/.env
+!**/.env.example
+
+# Logs
+*.log
+*.log.*
+
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Home Assistant
+infra/ha_config/.storage/
+infra/ha_config/home-assistant.log**
+infra/services/backend/ha_config/
+
+# Local SQLite (dev fallback + accidental repo root DB)
+cybertwin.db
+cybertwin.db-shm
+cybertwin.db-wal
+infra/services/backend/cybertwin.db
+infra/services/backend/cybertwin.db-shm
+infra/services/backend/cybertwin.db-wal
+
+# Home Assistant runtime (avoid merge noise)
+infra/ha_config/.HA_VERSION
+infra/ha_config/.ha_run.lock
+
+# Local environment and IDE configurations
+.vscode/
+.idea/

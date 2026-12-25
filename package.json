@@ -1,0 +1,15 @@
+{
+  "name": "CyberTwin-monorepo",
+  "private": true,
+  "scripts": {
+    "infra:up": "docker compose -f infra/docker-compose.yml up --build -d",
+    "infra:up:fg": "docker compose -f infra/docker-compose.yml up --build",
+    "infra:down": "docker compose -f infra/docker-compose.yml down"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0"
+  }
+}

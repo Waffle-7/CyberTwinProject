@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-05-21T00:02:27.539079+00:00",
+  "parameters": {
+    "attack_since": "20m",
+    "secure_since": "0",
+    "match_window_sec": 120.0,
+    "gt_dedupe_sec": 120.0,
+    "secure_alert_window_sec": 60.0,
+    "c2_container": "cybertwin-c2",
+    "simulator_containers": "iot-lock,iot-lock-garage,iot-cam-in,iot-therm1,iot-motion",
+    "source": "both",
+    "export_json": "accuracy_attack_v2.json",
+    "verbose": false
+  },
+  "report": {
+    "confusion": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0
+    },
+    "metrics": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "false_positive_rate": 0.0,
+      "total": 10.0
+    },
+    "per_attack_type": {
+      "DoS": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "metrics": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "false_positive_rate": 0.0,
+          "total": 2.0
+        }
+      },
+      "Unauthorized Access": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "metrics": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "false_positive_rate": 0.0,
+          "total": 2.0
+        }
+      },
+      "Spoofing": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "metrics": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "false_positive_rate": 0.0,
+          "total": 2.0
+        }
+      },
+      "Firmware Exploit": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "metrics": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "false_positive_rate": 0.0,
+          "total": 2.0
+        }
+      },
+      "Eavesdropping": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "metrics": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "false_positive_rate": 0.0,
+          "total": 2.0
+        }
+      }
+    },
+    "ai_subset": {
+      "tp": 0,
+      "fn": 10,
+      "metrics": {
+        "accuracy": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "false_positive_rate": 0.0,
+        "total": 10.0
+      }
+    },
+    "ground_truth_sources": {
+      "simulator_log_raw": 5,
+      "forensic_snapshot_raw": 10,
+      "c2_log_publish_raw": 0,
+      "merged_incidents": 10
+    }
+  }
+}

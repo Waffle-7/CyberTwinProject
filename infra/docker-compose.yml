@@ -1,0 +1,374 @@
+# 1. تعريف القوالب (خارج قسم services ليتم تجاهلها كحاويات مستقلة)
+x-iot-template: &iot_template
+  image: python:3.12-slim
+  # Omit profile "simulators" for a light stack (no MQTT publishers). Start them with:
+  #   docker compose --profile simulators up -d
+  profiles:
+    - simulators
+  volumes:
+    - .:/app
+    - ./certs:/app/certs:ro
+    
+  working_dir: /app
+  command: >
+    sh -c "pip install -q paho-mqtt==1.6.1 && python -u simulator.py"
+  depends_on:
+    - mqtt
+  restart: unless-stopped
+
+services:
+  mqtt:
+    image: eclipse-mosquitto:2
+    container_name: cybertwin-mqtt
+
+    ports:
+      - "1883:1883"
+      - "8883:8883"
+
+    volumes:
+      - ./mqtt/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./certs:/mosquitto/certs:rw
+      - mosquitto_data:/mosquitto/data
+
+    restart: unless-stopped
+
+    networks:
+      - cybertwin_fresh_net
+
+    healthcheck:
+      test: ["CMD", "sh", "-c", "exit 0"]
+      interval: 10s
+      timeout: 8s
+      retries: 5
+      start_period: 25s
+
+  homeassistant:
+    image: homeassistant/home-assistant:stable
+    container_name: cybertwin-ha
+    depends_on:
+      - mqtt
+    environment:
+      - TZ=Asia/Riyadh
+    ports:
+      - "8123:8123"
+    volumes:
+      - ./ha_config:/config
+    restart: unless-stopped
+    networks:
+      - cybertwin_fresh_net
+
+  postgres:
+    image: postgres:16
+    container_name: cybertwin-postgres
+    environment:
+      POSTGRES_USER: cybertwin
+      POSTGRES_PASSWORD: cybertwin_pw
+    ports:
+      - "5432:5432"
+    volumes:
+      - cybertwin_pgdata:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cybertwin -d cybertwin_registry"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+    networks:
+      - cybertwin_fresh_net
+
+  redis:
+    image: redis:7-alpine
+    container_name: cybertwin-redis
+    ports:
+      - "6379:6379"
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - cybertwin_redisdata:/data
+    restart: unless-stopped
+    networks:
+      - cybertwin_fresh_net
+
+  # --- FastAPI + MQTT→PostgreSQL (cybertwin_registry; same DB as mqtt_bridge) ---
+  backend:
+    build:
+      context: ./services/backend
+      dockerfile: Dockerfile
+    container_name: cybertwin-backend
+    working_dir: /app
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql://cybertwin:cybertwin_pw@postgres:5432/cybertwin_registry
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: "5432"
+      POSTGRES_USER: cybertwin
+      POSTGRES_PASSWORD: cybertwin_pw
+      POSTGRES_DB: cybertwin_registry
+      APP_ENV: development
+      DEV_RESET_ADMIN_PASSWORD: "1"
+      MQTT_BROKER: mqtt
+      MQTT_PORT: "1883"
+      CORS_ORIGINS: http://localhost:3000,http://127.0.0.1:3000,http://localhost,http://127.0.0.1
+    volumes:
+      - ./services/backend:/app
+      - ../schemas:/app/schemas:ro
+    restart: unless-stopped
+    networks:
+      - cybertwin_fresh_net
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/')\"",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 90s
+    depends_on:
+      mqtt:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+
+  mqtt_bridge:
+    build:
+      context: .
+      dockerfile: Dockerfile.mqtt-bridge
+    image: cybertwin-mqtt-bridge:local
+    container_name: cybertwin-mqtt-bridge
+    environment:
+      MQTT_URL: mqtt://mqtt:1883
+      # Same broker + listener as IoT simulators (TLS optional via mqtts://mqtt:8883 + certs volume).
+      DATABASE_URL: postgresql://cybertwin:cybertwin_pw@postgres:5432/cybertwin_registry
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: "5432"
+      POSTGRES_USER: cybertwin
+      POSTGRES_PASSWORD: cybertwin_pw
+      POSTGRES_DB: cybertwin_registry
+      # Leave alerts open after isolate so the dashboard shows attack rows (set "1" for legacy close-on-contain).
+      CYBERTWIN_CLOSE_ATTACK_ALERT_AFTER_ISOLATE: "0"
+    volumes:
+      - ./certs:/app/certs
+      # Dev UX: pick up bridge fixes without rebuilding the image (`COPY bridge.js` in Dockerfile).
+      - ./bridge.js:/bridge/bridge.js:ro
+    restart: unless-stopped
+    networks:
+      - cybertwin_fresh_net
+    depends_on:
+      mqtt:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+      backend:
+        condition: service_healthy
+
+  # --- المحرك المركزي (C2 Engine) ---
+  c2-engine:
+    build:
+      context: ../ai_models
+      dockerfile: Dockerfile
+    image: cybertwin-c2:local
+    container_name: cybertwin-c2
+    environment:
+      # Without this, print() is block-buffered in Docker and docker logs look empty.
+      PYTHONUNBUFFERED: "1"
+      # نفس اسم الخدمة الذي يستخدمه mqtt_bridge (ليس host.docker.internal)
+      MQTT_BROKER: mqtt
+      MQTT_PORT: "1883"
+      MQTT_TOPIC_FILTER: cybertwin/#
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: "5432"
+      POSTGRES_USER: cybertwin
+      POSTGRES_PASSWORD: cybertwin_pw
+      POSTGRES_DB: cybertwin_registry
+      POSTGRES_FORENSICS_DB: cybertwin_forensics
+      # Publish OFF to {topic}/control after C2 handles an attack so the matching IoT simulator stops MQTT state traffic.
+      CYBERTWIN_PAUSE_SIMULATOR_ON_ATTACK: "1"
+    privileged: true
+    cap_add:
+      - NET_ADMIN
+    volumes:
+      - ../ai_models:/app
+      - ../soar:/app/soar
+    working_dir: /app
+    # Ensures psycopg2 is present even if the image was built before Dockerfile listed psycopg2-binary.
+    command: ["sh", "-c", "pip install --no-cache-dir -q psycopg2-binary==2.9.9 && exec python c2_server.py"]
+    networks:
+      - cybertwin_fresh_net
+    depends_on:
+      mqtt:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # --- تعريف الـ 20 جهازاً ---
+  # --- أجهزة تحت الاختبار (Attacking Nodes) ---
+  
+  iot_lock:
+    <<: *iot_template
+    container_name: iot-lock
+    hostname: iot-lock
+    # Default: normal traffic. For DoS lab traffic use: docker compose -f docker-compose.yml -f docker-compose.attacks.yml up
+    environment: { TOPIC: "cybertwin/lock/main/state", KIND: "lock", IP: "172.18.0.10", MODE: "normal" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.10" } }
+
+  iot_lock_garage:
+    <<: *iot_template
+    container_name: iot-lock-garage
+    hostname: iot-lock-garage
+    environment: { TOPIC: "cybertwin/lock/garage/state", KIND: "lock", IP: "172.18.0.30", MODE: "normal" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.30" } }
+
+  iot_cam_in:
+    <<: *iot_template
+    container_name: iot-cam-in
+    hostname: iot-cam-in
+    environment: { TOPIC: "cybertwin/camera/indoor/state", KIND: "binary", IP: "172.18.0.17", MODE: "normal" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.17" } }
+
+  iot_therm1:
+    <<: *iot_template
+    container_name: iot-therm1
+    hostname: iot-therm1
+    environment: { TOPIC: "cybertwin/thermostat1/state", KIND: "temperature", IP: "172.18.0.19", MODE: "normal" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.19" } }
+    
+ 
+  iot_motion:
+    <<: *iot_template
+    container_name: iot-motion
+    hostname: iot-motion
+    environment: { TOPIC: "cybertwin/sensor/motion/state", KIND: "motion", IP: "172.18.0.11" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.11" } }
+
+  iot_glass:
+    <<: *iot_template
+    container_name: iot-glass
+    hostname: iot-glass
+    environment: { TOPIC: "cybertwin/sensor/glass/state", KIND: "motion", IP: "172.18.0.12" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.12" } }
+
+  iot_doorbell:
+    <<: *iot_template
+    container_name: iot-doorbell
+    hostname: iot-doorbell
+    environment: { TOPIC: "cybertwin/doorbell/state", KIND: "binary", IP: "172.18.0.13" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.13" } }
+
+  iot_cam_out1:
+    <<: *iot_template
+    container_name: iot-cam-out1
+    hostname: iot-cam-out1
+    environment: { TOPIC: "cybertwin/camera/outdoor1/state", KIND: "binary", IP: "172.18.0.14" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.14" } }
+
+  iot_cam_out2:
+    <<: *iot_template
+    container_name: iot-cam-out2
+    hostname: iot-cam-out2
+    environment: { TOPIC: "cybertwin/camera/outdoor2/state", KIND: "binary", IP: "172.18.0.15" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.15" } }
+
+  iot_cam_out3:
+    <<: *iot_template
+    container_name: iot-cam-out3
+    hostname: iot-cam-out3
+    environment: { TOPIC: "cybertwin/camera/outdoor3/state", KIND: "binary", IP: "172.18.0.16" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.16" } }
+
+ 
+
+  iot_panel:
+    <<: *iot_template
+    container_name: iot-panel
+    hostname: iot-panel
+    environment: { TOPIC: "cybertwin/panel/state", KIND: "binary", IP: "172.18.0.18" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.18" } }
+
+ 
+  iot_therm2:
+    <<: *iot_template
+    container_name: iot-therm2
+    hostname: iot-therm2
+    environment: { TOPIC: "cybertwin/thermostat2/state", KIND: "temperature", IP: "172.18.0.20" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.20" } }
+
+  iot_smoke:
+    <<: *iot_template
+    container_name: iot-smoke
+    hostname: iot-smoke
+    environment: { TOPIC: "cybertwin/sensor/smoke/state", KIND: "binary", IP: "172.18.0.21" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.21" } }
+
+  iot_vacuum:
+    <<: *iot_template
+    container_name: iot-vacuum
+    hostname: iot-vacuum
+    environment: { TOPIC: "cybertwin/vacuum/state", KIND: "binary", IP: "172.18.0.22" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.22" } }
+
+  iot_irrigation:
+    <<: *iot_template
+    container_name: iot-irrigation
+    hostname: iot-irrigation
+    environment: { TOPIC: "cybertwin/irrigation/state", KIND: "binary", IP: "172.18.0.23" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.23" } }
+
+  iot_aqara:
+    <<: *iot_template
+    container_name: iot-aqara
+    hostname: iot-aqara
+    environment: { TOPIC: "cybertwin/sensor/aqara/state", KIND: "temperature", IP: "172.18.0.24" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.24" } }
+
+  iot_humidifier:
+    <<: *iot_template
+    container_name: iot-humidifier
+    hostname: iot-humidifier
+    environment: { TOPIC: "cybertwin/humidifier/state", KIND: "binary", IP: "172.18.0.25" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.25" } }
+
+  iot_tv:
+    <<: *iot_template
+    container_name: iot-tv
+    hostname: iot-tv
+    environment: { TOPIC: "cybertwin/tv/state", KIND: "binary", IP: "172.18.0.26" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.26" } }
+
+  iot_speaker:
+    <<: *iot_template
+    container_name: iot-speaker
+    hostname: iot-speaker
+    environment: { TOPIC: "cybertwin/speaker/state", KIND: "binary", IP: "172.18.0.27" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.27" } }
+
+  iot_clock:
+    <<: *iot_template
+    container_name: iot-clock
+    hostname: iot-clock
+    environment: { TOPIC: "cybertwin/clock/state", KIND: "binary", IP: "172.18.0.28" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.28" } }
+
+  iot_speaker_air:
+    <<: *iot_template
+    container_name: iot-speaker-air
+    hostname: iot-speaker-air
+    environment: { TOPIC: "cybertwin/speaker_air/state", KIND: "binary", IP: "172.18.0.29" }
+    networks: { cybertwin_fresh_net: { ipv4_address: "172.18.0.29" } }
+
+volumes:
+  mosquitto_data:
+  cybertwin_pgdata:
+  cybertwin_redisdata:
+
+networks:
+  # Explicit name avoids stale project-prefixed networks after compose file churn.
+  cybertwin_fresh_net:
+    name: cybertwin_fresh_net
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.18.0.0/16

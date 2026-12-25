@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "compose:up": "docker compose up --build -d",
+    "compose:up:fg": "docker compose up --build",
+    "compose:down": "docker compose down"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "mqtt": "^5.15.1",
+    "pg": "^8.13.1"
+  }
+}

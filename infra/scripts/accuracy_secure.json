@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-05-20T22:03:06.407640+00:00",
+  "parameters": {
+    "attack_since": "0",
+    "secure_since": "15m",
+    "match_window_sec": 120.0,
+    "secure_alert_window_sec": 60.0,
+    "c2_container": "cybertwin-c2",
+    "simulator_containers": "iot-lock,iot-lock-garage,iot-cam-in,iot-therm1,iot-motion",
+    "source": "both",
+    "export_json": "accuracy_secure.json",
+    "verbose": false
+  },
+  "report": {
+    "confusion": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 9
+    },
+    "metrics": {
+      "accuracy": 1.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "false_positive_rate": 0.0,
+      "total": 9.0
+    },
+    "per_attack_type": {
+      "DoS": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "metrics": {
+          "accuracy": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "false_positive_rate": 0.0,
+          "total": 0.0
+        }
+      },
+      "Unauthorized Access": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "metrics": {
+          "accuracy": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "false_positive_rate": 0.0,
+          "total": 0.0
+        }
+      },
+      "Spoofing": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "metrics": {
+          "accuracy": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "false_positive_rate": 0.0,
+          "total": 0.0
+        }
+      },
+      "Firmware Exploit": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "metrics": {
+          "accuracy": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "false_positive_rate": 0.0,
+          "total": 0.0
+        }
+      },
+      "Eavesdropping": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "metrics": {
+          "accuracy": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "false_positive_rate": 0.0,
+          "total": 0.0
+        }
+      }
+    },
+    "ai_subset": {
+      "tp": 0,
+      "fn": 0,
+      "metrics": {
+        "accuracy": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "false_positive_rate": 0.0,
+        "total": 0.0
+      }
+    }
+  }
+}

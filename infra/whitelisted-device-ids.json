@@ -1,0 +1,23 @@
+[
+  "lock.main",
+  "lock.garage",
+  "camera.outdoor1",
+  "camera.outdoor2",
+  "camera.outdoor3",
+  "camera.indoor",
+  "sensor.motion",
+  "sensor.glass",
+  "sensor.smoke",
+  "sensor.aqara",
+  "thermostat1",
+  "thermostat2",
+  "doorbell",
+  "panel",
+  "vacuum",
+  "irrigation",
+  "humidifier",
+  "tv",
+  "speaker",
+  "speaker_air",
+  "clock"
+]

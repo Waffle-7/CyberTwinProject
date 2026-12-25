@@ -1,0 +1,13 @@
+{
+    "docker-compose.yml": "7efcf95aa59235ba4cbdc56bc22cd79908ddb05744014b43515e01803dc4096a",
+    "mqtt/mosquitto.conf": "f8d3b86140da9b0ab748d0e62f8f9f0eaa5687c8c2241186aa7bcec7dd44a9b3",
+    "securityUtils.js": "ecbce9d4ae3b6c99392b0db8bcf8bb9e4c30dc223d87445803db4acd92e32897",
+    "bridge.js": "3415cbb7fbab8bdd4a0f559a4756e1dde548f2a31a43a3334bb50ad0419f7f12",
+    "whitelisted-device-ids.json": "7439a03c09ed0d043744590700628ce727165e791f5fb6b24b2644019af2af72",
+    "../ai_models/layer1_anomaly_model.joblib": "f382ff44861c4414833e07f8368d234aac5e00ad7c54931e459baa9f922734aa",
+    "../ai_models/layer2_attack_classifier.joblib": "03fa7b554b37c7e88186b87fcfcbcbcd5a6ead987d15d35111e2bf6e07864149",
+    "../ai_models/response_system.py": "e9f72013620b5ff2a55f9605f354fb46c3f23a4684b8556758b5f1dd623849c9",
+    "../ai_models/c2_server.py": "7f239a905de1585d1c4343274daf5ce64b70f28f601df82fc99c99e315315f6b",
+    "../ai_models/preprocess.py": "e1a7fcb19c5da75171d59ac0a58f04279b02610d10ff990c0ef680a4fadd1e7a",
+    "../ai_models/layer1_metadata.json": "ede614a655faddfcfd1ab2fa320c2ec49ca5a5d29bcaf8b05d82fd0d02986335"
+}

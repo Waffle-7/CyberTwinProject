@@ -1,0 +1,18 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-dotenv
+psycopg2-binary
+passlib[bcrypt]
+# bcrypt 4.1+ removed the wrap-bug detection helper that passlib calls during
+# backend init, which crashes with a confusing "password cannot be longer than
+# 72 bytes" error even on short passwords. Pin to 4.0.x until passlib catches up.
+bcrypt==4.0.1
+python-jose[cryptography]
+python-multipart
+email-validator
+httpx
+pyotp
+qrcode[pil]
+paho-mqtt>=1.6.1,<2

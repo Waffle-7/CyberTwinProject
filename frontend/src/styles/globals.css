@@ -1,0 +1,571 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --background: #ffffff;
+  --foreground: oklch(0.145 0 0);
+  --card: #ffffff;
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: #030213;
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.95 0.0058 264.53);
+  --secondary-foreground: #030213;
+  --muted: #ececf0;
+  --muted-foreground: #717182;
+  --accent: #e9ebef;
+  --accent-foreground: #030213;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(0, 0, 0, 0.1);
+  --input: transparent;
+  --input-background: #f3f3f5;
+  --switch-background: #cbced4;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: #030213;
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+  /* Modal password fields — border aligned with design tokens (slate-200) */
+  --cyber-modal-input-border: #e2e8f0;
+}
+
+.dark {
+  /* Page vs card: separate stops so panels are visually distinct */
+  --background: oklch(0.12 0.02 260);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0.025 265);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0.025 265);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --input-background: oklch(0.22 0 0);
+  --ring: oklch(0.439 0 0);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+  --cyber-modal-input-border: oklch(0.38 0.02 250);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  /* Smooth dark mode transitions */
+  html {
+    transition: background-color 0.3s ease;
+  }
+  
+  .dark {
+    color-scheme: dark;
+  }
+}
+
+/**
+ * Base typography. Skipped for subtrees where an ancestor already sets a Tailwind `text-*` class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
+
+/**
+ * Device management & security actions (theme tokens + :root / .dark).
+ * Pair with layout utilities in TSX.
+ */
+@layer components {
+  .cyber-device-details__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: flex-end;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .cyber-btn-password-reset {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.375rem;
+    min-height: 2.25rem;
+    padding: 0 1rem;
+    font-size: 0.875rem;
+    font-weight: var(--font-weight-medium);
+    line-height: 1.25;
+    border-radius: var(--radius-md);
+    background: var(--primary);
+    color: var(--primary-foreground);
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: opacity 0.15s ease, transform 0.1s ease;
+  }
+
+  .cyber-btn-password-reset svg {
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
+  }
+
+  .cyber-btn-password-reset:hover {
+    opacity: 0.92;
+  }
+
+  .cyber-btn-password-reset:active {
+    transform: scale(0.98);
+  }
+
+  .cyber-btn-password-reset:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px color-mix(in oklab, var(--ring) 45%, transparent);
+  }
+
+  .cyber-btn-password-reset:disabled {
+    opacity: 0.5;
+    pointer-events: none;
+  }
+
+  .cyber-password-confirm__content {
+    background: var(--card);
+    color: var(--card-foreground);
+    border-color: var(--border);
+    border-radius: var(--radius-lg);
+  }
+
+  /* Strip Radix/shadcn default `p-6` + `gap-4` so inner stack owns 24px padding */
+  [data-slot="alert-dialog-content"].cyber-password-confirm__content {
+    padding: 0 !important;
+    gap: 0 !important;
+  }
+
+  /**
+   * Single child of AlertDialogContent so Radix `grid gap-*` does not collapse
+   * spacing between fragment siblings.
+   */
+  .cyber-password-modal__stack {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+    padding: 24px;
+    text-align: left;
+    box-sizing: border-box;
+  }
+
+  .cyber-password-modal__stack [data-slot="alert-dialog-header"] {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    gap: 12px;
+  }
+
+  .cyber-password-confirm__title {
+    color: var(--foreground);
+    font-weight: var(--font-weight-medium);
+    letter-spacing: -0.02em;
+    font-size: 1.125rem;
+    line-height: 1.35;
+  }
+
+  .cyber-password-confirm__lead {
+    color: var(--muted-foreground);
+    font-size: 0.875rem;
+    line-height: 1.5;
+    text-align: left;
+  }
+
+  .cyber-password-confirm__lead p + p {
+    margin-top: 0.5rem;
+  }
+
+  .cyber-password-confirm__mono {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    color: var(--foreground);
+  }
+
+  .cyber-password-confirm__warning {
+    color: var(--chart-5);
+  }
+
+  .cyber-password-confirm__actions {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 24px;
+    width: 100%;
+    row-gap: 16px;
+    padding-top: 20px;
+    margin-top: 4px;
+    border-top: 1px solid var(--cyber-modal-input-border);
+  }
+
+  .cyber-password-confirm__content--wide {
+    max-width: min(30rem, calc(100vw - 2rem));
+  }
+
+  .cyber-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+  }
+
+  .cyber-password-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+  }
+
+  .cyber-password-form__intro {
+    margin: 0;
+    color: var(--muted-foreground);
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
+
+  .cyber-credential-field {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .cyber-credential-label {
+    display: block;
+    margin: 0;
+    padding: 0;
+    font-size: 0.875rem;
+    font-weight: var(--font-weight-medium);
+    line-height: 1.35;
+    letter-spacing: 0.01em;
+    color: var(--foreground);
+  }
+
+  /* Credential inputs: explicit border and padding */
+  .cyber-credential-input {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 44px;
+    padding: 10px;
+    font-size: 0.875rem;
+    font-weight: var(--font-weight-normal);
+    line-height: 1.35;
+    font-family: inherit;
+    color: var(--foreground);
+    background: var(--input-background);
+    border: 1px solid var(--cyber-modal-input-border);
+    border-radius: var(--radius-md);
+    transition:
+      color 0.15s ease,
+      box-shadow 0.15s ease,
+      border-color 0.15s ease;
+  }
+
+  .cyber-credential-input::placeholder {
+    color: var(--muted-foreground);
+  }
+
+  .cyber-credential-input:focus-visible {
+    outline: none;
+    border-color: var(--ring);
+    box-shadow: 0 0 0 3px color-mix(in oklab, var(--ring) 50%, transparent);
+  }
+
+  .cyber-credential-input:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .cyber-credential-input[aria-invalid="true"] {
+    border-color: var(--destructive);
+    box-shadow: 0 0 0 3px color-mix(in oklab, var(--destructive) 22%, transparent);
+  }
+
+  .cyber-credential-error {
+    margin: 0;
+    font-size: 0.75rem;
+    line-height: 1.35;
+    color: var(--destructive);
+  }
+
+  .cyber-password-meter {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 2px;
+  }
+
+  .cyber-password-meter__tracks {
+    display: flex;
+    gap: 0.35rem;
+    align-items: stretch;
+  }
+
+  .cyber-password-meter__segment {
+    flex: 1;
+    height: 0.35rem;
+    border-radius: 9999px;
+    background: var(--muted);
+    transition: background-color 0.2s ease;
+  }
+
+  .cyber-password-meter[data-score="1"] {
+    --meter-active: var(--destructive);
+  }
+
+  .cyber-password-meter[data-score="2"] {
+    --meter-active: var(--chart-5);
+  }
+
+  .cyber-password-meter[data-score="3"] {
+    --meter-active: var(--chart-2);
+  }
+
+  .cyber-password-meter[data-score="4"] {
+    --meter-active: var(--chart-3);
+  }
+
+  .cyber-password-meter__segment.is-active {
+    background: var(--meter-active, var(--muted-foreground));
+  }
+
+  .cyber-password-meter__label {
+    font-size: 0.75rem;
+    line-height: 1.25;
+    color: var(--muted-foreground);
+    font-weight: var(--font-weight-medium);
+  }
+
+  .cyber-password-form__actions {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 24px;
+    width: 100%;
+    row-gap: 16px;
+    padding-top: 20px;
+    margin-top: 4px;
+    border-top: 1px solid var(--cyber-modal-input-border);
+  }
+
+  .cyber-password-form__actions .cyber-btn-password-reset {
+    min-width: 9rem;
+  }
+
+  /* Secondary cancel — muted surface, visually distinct from primary */
+  .cyber-btn-ghost-cancel {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.25rem;
+    min-width: 5.5rem;
+    padding: 0 1rem;
+    font-size: 0.875rem;
+    font-weight: var(--font-weight-medium);
+    border-radius: var(--radius-md);
+    background: var(--secondary);
+    color: var(--secondary-foreground);
+    border: 1px solid var(--border);
+    cursor: pointer;
+    transition:
+      background-color 0.15s ease,
+      color 0.15s ease,
+      border-color 0.15s ease;
+  }
+
+  .cyber-btn-ghost-cancel:hover {
+    background: var(--muted);
+    color: var(--foreground);
+    border-color: var(--border);
+  }
+
+  .cyber-btn-ghost-cancel:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px color-mix(in oklab, var(--ring) 45%, transparent);
+  }
+
+  .cyber-btn-ghost-cancel:disabled {
+    opacity: 0.5;
+    pointer-events: none;
+  }
+
+  /* Danger — destructive palette only for irreversible / high-risk confirm */
+  .cyber-btn-confirm-destructive {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.25rem;
+    min-width: 8.5rem;
+    padding: 0 1.125rem;
+    font-size: 0.875rem;
+    font-weight: var(--font-weight-medium);
+    border-radius: var(--radius-md);
+    background: var(--destructive);
+    color: var(--destructive-foreground);
+    border: 1px solid color-mix(in oklab, var(--destructive) 78%, var(--foreground));
+    cursor: pointer;
+    transition:
+      opacity 0.15s ease,
+      filter 0.15s ease;
+  }
+
+  .cyber-btn-confirm-destructive:hover {
+    opacity: 0.95;
+    filter: brightness(1.03);
+  }
+
+  .cyber-btn-confirm-destructive:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px color-mix(in oklab, var(--destructive) 35%, transparent);
+  }
+
+  .cyber-btn-confirm-destructive:disabled {
+    opacity: 0.5;
+    pointer-events: none;
+  }
+}

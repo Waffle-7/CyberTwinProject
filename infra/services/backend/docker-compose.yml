@@ -1,0 +1,85 @@
+services:
+
+  mqtt:
+    image: eclipse-mosquitto:2
+    container_name: cybertwin-mqtt
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mqtt/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - mosquitto_data:/mosquitto/data
+    restart: unless-stopped
+
+  homeassistant:
+    image: homeassistant/home-assistant:stable
+    container_name: cybertwin-ha
+    depends_on:
+      - mqtt
+    environment:
+      - TZ=Asia/Riyadh
+    ports:
+      - "8123:8123"
+    volumes:
+      - ./ha_config:/config
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16
+    container_name: cybertwin-postgres
+    environment:
+      POSTGRES_USER: cybertwin
+      POSTGRES_PASSWORD: cybertwin_pw
+      # Default DB for the superuser; init scripts add cybertwin_registry / _privacy / etc.
+      POSTGRES_DB: cybertwin
+    ports:
+      # Host port 15432 (not 5432): on Windows, 5432 falls in the reserved
+      # range 5431-5530 and cannot be bound. Container-internal port stays 5432.
+      - "15432:5432"
+    volumes:
+      - cybertwin_pgdata:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cybertwin -d cybertwin"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: cybertwin-redis
+    ports:
+      - "6379:6379"
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - cybertwin_redisdata:/data
+    restart: unless-stopped
+
+  backend:
+    build: .
+    container_name: cybertwin-backend
+    depends_on:
+      postgres:
+        condition: service_healthy
+    env_file:
+      - .env
+    environment:
+      # Override .env so the container connects via the docker network hostname.
+      DATABASE_URL: postgresql://cybertwin:cybertwin_pw@postgres:5432/cybertwin_registry
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: "5432"
+      POSTGRES_USER: cybertwin
+      POSTGRES_PASSWORD: cybertwin_pw
+      POSTGRES_DB: cybertwin_registry
+      APP_ENV: development
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    restart: unless-stopped
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+volumes:
+  mosquitto_data:
+  cybertwin_pgdata:
+  cybertwin_redisdata:

@@ -1,0 +1,131 @@
+# إعدادات قاعدة البيانات (PostgreSQL) لمشروع CyberTwin
+recorder:
+  db_url: postgresql://cybertwin:cybertwin_pw@cybertwin-postgres:5432/cybertwin_baselines
+  purge_keep_days: 7
+
+mqtt:
+  sensor:
+    # --- أجهزة المداخل والأمان ---
+    - name: "Main Entrance Smart Lock"
+      state_topic: "cybertwin/lock/main/state"
+      unique_id: "lock_main_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/lock/main/state"
+
+    - name: "Perimeter Motion Sensor"
+      state_topic: "cybertwin/sensor/motion/state"
+      unique_id: "pir_ext_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/sensor/motion/state"
+
+    - name: "Glass Break Sensor"
+      state_topic: "cybertwin/sensor/glass/state"
+      unique_id: "sensor_glass_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/sensor/glass/state"
+
+    - name: "Smart Doorbell"
+      state_topic: "cybertwin/doorbell/state"
+      unique_id: "bell_ext_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/doorbell/state"
+
+    # --- الكاميرات ---
+    - name: "Outdoor Camera 1"
+      state_topic: "cybertwin/camera/outdoor1/state"
+      unique_id: "cam_ext_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/camera/outdoor1/state"
+
+    - name: "Outdoor Camera 2"
+      state_topic: "cybertwin/camera/outdoor2/state"
+      unique_id: "cam_ext_02"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/camera/outdoor2/state"
+
+    - name: "Outdoor Camera 3"
+      state_topic: "cybertwin/camera/outdoor3/state"
+      unique_id: "cam_ext_03"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/camera/outdoor3/state"
+
+    - name: "Indoor Smart Camera"
+      state_topic: "cybertwin/camera/indoor/state"
+      unique_id: "cam_int_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/camera/indoor/state"
+
+    # --- المناخ والتحكم ---
+    - name: "Central Control Panel"
+      state_topic: "cybertwin/panel/state"
+      unique_id: "smart_panel_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/panel/state"
+
+    - name: "Nest Thermostat Downstairs"
+      state_topic: "cybertwin/thermostat1/state"
+      unique_id: "thermostat_nest_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/thermostat1/state"
+
+    - name: "Nest Thermostat Upstairs"
+      state_topic: "cybertwin/thermostat2/state"
+      unique_id: "thermostat_nest_02"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/thermostat2/state"
+
+    # --- أجهزة السلامة والخدمة ---
+    - name: "Smoke Detector Kitchen"
+      state_topic: "cybertwin/sensor/smoke/state"
+      unique_id: "smoke_det_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/sensor/smoke/state"
+
+    - name: "Robot Vacuum"
+      state_topic: "cybertwin/vacuum/state"
+      unique_id: "vac_floor_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/vacuum/state"
+
+    - name: "Smart Irrigation System"
+      state_topic: "cybertwin/irrigation/state"
+      unique_id: "irrigation_smart_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/irrigation/state"
+
+    - name: "Aqara Motion Sensor"
+      state_topic: "cybertwin/sensor/aqara/state"
+      unique_id: "pir_aqara_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/sensor/aqara/state"
+
+    - name: "Ultrasonic Humidifier"
+      state_topic: "cybertwin/humidifier/state"
+      unique_id: "humidifier_smart_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/humidifier/state"
+
+    # --- ترفيه وإضاءة ---
+    - name: "Smart TV Dashboard"
+      state_topic: "cybertwin/tv/state"
+      unique_id: "tv_smart_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/tv/state"
+
+    - name: "Living Room Smart Speaker"
+      state_topic: "cybertwin/speaker/state"
+      unique_id: "speaker_living_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/speaker/state"
+
+    - name: "Lenovo Smart Clock"
+      state_topic: "cybertwin/clock/state"
+      unique_id: "smart_clock_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/clock/state"
+
+    - name: "Wireless Speaker Clock"
+      state_topic: "cybertwin/speaker_air/state"
+      unique_id: "speak_air_01"
+      value_template: "{{ value_json.status }}"
+      json_attributes_topic: "cybertwin/speaker_air/state"

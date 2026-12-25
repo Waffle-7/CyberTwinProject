@@ -1,0 +1,47 @@
+# Optional: merges attack MODE overrides on five lab nodes (see attack-demo-allowlist.json on the bridge).
+# Requires IoT simulators: add --profile simulators
+#   docker compose -f docker-compose.yml -f docker-compose.attacks.yml --profile simulators up -d
+#
+# CYBERTWIN_SIM_ATTACK_INTERVAL_SEC — cadence ثابت للديمو (بدون فجوات طويلة).
+# CYBERTWIN_ATTACK_ALERT_COOLDOWN_MS على mqtt_bridge — فاصل بين تنبيهات نفس الجهاز+النوع (الافتراضي بالـ bridge 60s).
+services:
+  mqtt_bridge:
+    environment:
+      CYBERTWIN_ATTACK_ALERT_COOLDOWN_MS: "12000"
+
+  iot_lock:
+    environment:
+      TOPIC: "cybertwin/lock/main/state"
+      KIND: "lock"
+      IP: "172.18.0.10"
+      MODE: "dos"
+      CYBERTWIN_SIM_ATTACK_INTERVAL_SEC: "5"
+  iot_lock_garage:
+    environment:
+      TOPIC: "cybertwin/lock/garage/state"
+      KIND: "lock"
+      IP: "172.18.0.30"
+      MODE: "unauthorized"
+      CYBERTWIN_SIM_ATTACK_INTERVAL_SEC: "5"
+  iot_cam_in:
+    environment:
+      TOPIC: "cybertwin/camera/indoor/state"
+      KIND: "binary"
+      IP: "172.18.0.17"
+      MODE: "spoofing"
+      CYBERTWIN_SIM_ATTACK_INTERVAL_SEC: "5"
+  iot_therm1:
+    environment:
+      TOPIC: "cybertwin/thermostat1/state"
+      KIND: "temperature"
+      IP: "172.18.0.19"
+      MODE: "firmware"
+      CYBERTWIN_SIM_ATTACK_INTERVAL_SEC: "5"
+  iot_motion:
+    environment:
+      TOPIC: "cybertwin/sensor/motion/state"
+      KIND: "motion"
+      IP: "172.18.0.11"
+      MODE: "eavesdropping"
+      EAVESDROP_PROFILE: "simulated"
+      CYBERTWIN_SIM_ATTACK_INTERVAL_SEC: "5"

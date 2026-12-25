@@ -1,0 +1,16 @@
+# Pure-JS `pg` client — no native compile step required.
+FROM node:20-bookworm-slim
+
+WORKDIR /bridge
+
+COPY package.json ./
+COPY bridge.js ./
+COPY attack-demo-allowlist.json ./
+COPY whitelisted-device-ids.json ./
+
+RUN npm install --omit=dev --no-audit --no-fund \
+  && npm cache clean --force
+
+ENV NODE_ENV=production
+
+CMD ["node", "bridge.js"]

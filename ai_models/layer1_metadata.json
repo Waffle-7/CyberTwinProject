@@ -1,0 +1,17 @@
+{
+    "features": [
+        "Destination Port",
+        "Flow Duration",
+        "Total Length of Fwd Packets",
+        "Init_Win_bytes_forward",
+        "Bwd Packet Length Std",
+        "Fwd Packets/s",
+        "Bwd Packets/s",
+        "Total Fwd Packets",
+        "Fwd IAT Total",
+        "ACK Flag Count"
+    ],
+    "contamination": 0.2,
+    "scaler_type": "StandardScaler",
+    "model_type": "IsolationForest"
+}
