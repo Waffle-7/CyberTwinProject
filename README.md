@@ -76,6 +76,7 @@ Using **Docker** ensures the same Python (**3.12**) environment, database volume
 > **Note:** Do not run host `uvicorn` against a different `cybertwin.db` than the Docker volume if you expect MQTT simulators and the bridge data to appear in the dashboard.
 
 ### Optional: Running Backend on Host
+
 Use **Python 3.12** (see `.python-version`), create a virtual environment, install `infra/services/backend/requirements.txt`, and run from `infra/services/backend` with `DATABASE_URL` pointing to the shared DB.
 
 ---
